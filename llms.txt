@@ -1,0 +1,22 @@
+# SaaSSwitcher SaaS ROI Calculator
+
+> A free calculator that estimates SaaS ROI percentage, net annual value, and hours saved per year from time savings and added revenue.
+
+## About
+
+The SaaSSwitcher SaaS ROI Calculator helps buyers and teams judge a software subscription before purchasing or renewing it. It combines time savings and added revenue with subscription cost to show estimated returns.
+
+## Main page
+
+- [SaaS ROI Calculator](https://saasswitcher.github.io/saas-roi-calculator/): Calculate ROI percentage, net annual value, and annual hours saved for a SaaS product.
+
+## Key outputs
+
+- ROI percentage
+- Net annual value
+- Hours saved per year
+
+## Resources
+
+- [Sitemap](https://saasswitcher.github.io/saas-roi-calculator/sitemap.xml): Canonical page listing for search engines and AI crawlers.
+- [Robots.txt](https://saasswitcher.github.io/saas-roi-calculator/robots.txt): Crawling permissions for search and AI agents.
